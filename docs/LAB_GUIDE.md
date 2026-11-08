@@ -42,6 +42,9 @@ It checks openssh-server, that sshd runs, port 22, ufw and password login, and p
 
 ## 1. Check the frame and the markers
 
+> If the robot turns wider than commanded (controllers at the steering limit on R1), work through [`STEERING_CHECKS.md`](STEERING_CHECKS.md) first.
+
+
 Robot still:
 ```bash
 ros2 launch limo_mocap_suite hw_check.launch.py
